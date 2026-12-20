@@ -1,0 +1,26 @@
+
+{
+  "name": "shifte-shab-game",
+  "version": "1.0.0",
+  "description": "Shift Shab Game",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win portable"
+  },
+  "devDependencies": {
+    "electron": "^39.2.7",
+    "electron-builder": "^26.0.12"
+  },
+  "build": {
+    "appId": "com.mehrab.shifteshab",
+    "productName": "Shift Shab",
+    "files": [
+      "main.js",
+      "شیفت شب.html"
+    ],
+    "win": {
+      "target": "portable"
+    }
+  }
+}
